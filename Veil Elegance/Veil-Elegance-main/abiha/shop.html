@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Veil Elegance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-name">Veil Elegance</span>
+                    <img src="Veil Elegance Logo.jpg.png" alt="Veil Elegance Logo" class="header-logo-img">
+                </a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-overlay" id="nav-overlay"></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="shop-dropdown">
+                    <button class="shop-toggle" type="button" aria-haspopup="true" aria-expanded="false">
+                        Shop Now
+                        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    <div class="shop-menu" aria-label="Shop Now sections">
+                        <div class="shop-menu-group">
+                            <p class="shop-menu-label">Discover</p>
+                            <ul>
+                                <li><a href="#payment-policy">Payment Policy</a></li>
+                                <li><a href="#packaging">Premium Packaging</a></li>
+                                <li><a href="#stories">Hijab Stories</a></li>
+                            </ul>
+                        </div>
+                        <div class="shop-menu-group">
+                            <p class="shop-menu-label">Shop & Offers</p>
+                            <ul>
+                                <li><a href="#collection">Our Collection</a></li>
+                                <li><a href="#track">Track Order</a></li>
+                                <li><a href="#promos">Luxury Offers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="header-icons">
+                <div class="wishlist-icon" onclick="openWishlist()">
+                    <span class="wishlist-count">0</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </div>
+                <div class="bag-icon" onclick="openBag()">
+                    <span class="bag-count">0</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </div>
+                <div class="profile-icon" onclick="openProfile()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div id="wishlist-preview" class="wishlist-preview" role="status" aria-live="polite"></div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="experience-banner" aria-label="Seamless shopping experience notice">
+            <p>
+                <strong>Swift browsing:</strong> Every section now renders instantly with smooth scrolling, so you can explore Veil Elegance without waiting.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>Welcome to Veil Elegance</h2>
+            <p class="about-intro">
+                At Veil Elegance, we believe that modesty is not just a style, it's a statement. Our collection is thoughtfully curated for women who value modesty but never compromise on style or comfort.
+            </p>
+
+            <h3>Our Story</h3>
+            <p>
+                Veil Elegance began with a passion for modest fashion and the desire to bring high-quality hijabs to every girl who wants to express her beauty with grace.
+            </p>
+            
+            <h3>Our Mission</h3>
+            <p>
+                To become a trusted modest-fashion brand that inspires confidence, faith, and elegance in women around the world.
+            </p>
+        </section>
+
+        <!-- Products Section (Shop Now) -->
+        <section id="products" class="products-section">
+            <!-- Trust Badge Section -->
+            <div class="trust-badge-section">
+                <div class="trust-badge-content">
+                    <div class="trust-stat">
+                        <span class="trust-number">1000+</span>
+                        <span class="trust-label">Happy Customers</span>
+                    </div>
+                    <div class="trust-stat">
+                        <span class="trust-number">5★</span>
+                        <span class="trust-label">Rated by 500+</span>
+                    </div>
+                    <div class="trust-stat">
+                        <span class="trust-number">7+</span>
+                        <span class="trust-label">Years of Trust</span>
+                    </div>
+                    <div class="trust-stat">
+                        <span class="trust-number">15+</span>
+                        <span class="trust-label">Cities Served</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Our Collection</h2>
+            <div class="products-grid" id="collection">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Moja Lux satin.jpg" alt="Moja Lux Satin" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Moja Lux Satin</h3>
+                        <p class="product-price">₹7,499</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Moja Lux Satin"
+                                data-product-price="7499"
+                                data-product-image="Moja Lux satin.jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Moja Lux Satin', 7499)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Zera neck cover.jpg" alt="Zera Neck Cover" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Zera Neck Cover</h3>
+                        <p class="product-price">₹6,699</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Zera Neck Cover"
+                                data-product-price="6699"
+                                data-product-image="Zera neck cover.jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Zera Neck Cover', 6699)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Zera Modal Hijab.jpg" alt="Zera Modal Hijab" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Zera Modal Hijab</h3>
+                        <p class="product-price">₹7,099</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Zera Modal Hijab"
+                                data-product-price="7099"
+                                data-product-image="Zera Modal Hijab.jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Zera Modal Hijab', 7099)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Clasic Crochet Cotton Hijab .jpg" alt="Classic Crochet Cotton Hijab" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Crochet Cotton Hijab</h3>
+                        <p class="product-price">₹5,999</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Classic Crochet Cotton Hijab"
+                                data-product-price="5999"
+                                data-product-image="Clasic Crochet Cotton Hijab .jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Classic Crochet Cotton Hijab', 5999)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Mettalic Hijab Pin.jpg" alt="Metallic Hijab Pin" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Metallic Hijab Pin</h3>
+                        <p class="product-price">₹899</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Metallic Hijab Pin"
+                                data-product-price="899"
+                                data-product-image="Mettalic Hijab Pin.jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Metallic Hijab Pin', 899)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="Sleeves.jpg" alt="Satin Sleeves" onerror="this.src='https://via.placeholder.com/300x400?text=Product+Image'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Satin Sleeves</h3>
+                        <p class="product-price">₹1,299</p>
+                        <div class="product-actions">
+                            <button
+                                class="wishlist-btn"
+                                data-product-name="Satin Sleeves"
+                                data-product-price="1299"
+                                data-product-image="Sleeves.jpg"
+                                onclick="toggleWishlist(this)"
+                                title="Add to Wishlist">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="add-to-bag-btn" onclick="addToBag('Satin Sleeves', 1299)">Add to Bag</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section id="stories" class="stories-section">
+                <h2>Hijab Stories</h2>
+                <div class="stories-grid">
+                    <!-- Story cards will be dynamically loaded here -->
+                </div>
+            </section>
+
+            <section id="track" class="track-section">
+                <h2>Track Your Order</h2>
+                <p class="track-intro">Enter your Veil Elegance order ID to view the latest status, payment summary, and delivery estimate.</p>
+                <form id="track-form" class="track-form">
+                    <input type="text" id="track-order-id" placeholder="Enter Order ID (e.g., HC123456789)" required>
+                    <button type="submit" class="track-button">Track Now</button>
+                </form>
+                <div id="track-results" class="track-results"></div>
+            </section>
+
+            <section id="payment-policy" class="policy-section">
+                <h2>Payment Policy</h2>
+                <div class="policy-content">
+                    <h3>Secure Payment Options</h3>
+                    <p>We accept all major credit/debit cards, UPI, and net banking for a seamless checkout experience.</p>
+                    
+                    <h3>Order Confirmation</h3>
+                    <p>You will receive an order confirmation email with your order details and tracking information once your payment is processed.</p>
+                    
+                    <h3>Pricing and Currency</h3>
+                    <p>All prices are in Indian Rupees (₹) and inclusive of all taxes unless stated otherwise.</p>
+                </div>
+            </section>
+
+            <section id="packaging" class="packaging-section">
+                <h2>Premium Packaging</h2>
+                <div class="packaging-content">
+                    <div class="packaging-feature">
+                        <h3>Elegant Gift Boxing</h3>
+                        <p>Each hijab comes in our signature gift box, perfect for gifting or keeping your collection organized.</p>
+                    </div>
+                    <div class="packaging-feature">
+                        <h3>Luxury Dust Bag</h3>
+                        <p>Includes a premium dust bag to protect your hijab when traveling or in storage.</p>
+                    </div>
+                    <div class="packaging-feature">
+                        <h3>Care Instructions</h3>
+                        <p>Every order includes detailed care instructions to maintain the quality of your hijab.</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions? We'd love to hear from you.</p>
+                    <div class="contact-method">
+                        <span class="contact-icon">✉️</span>
+                        <span>info@veilelegance.com</span>
+                    </div>
+                    <div class="contact-method">
+                        <span class="contact-icon">📱</span>
+                        <span>+91 1234567890</span>
+                    </div>
+                    <div class="contact-method">
+                        <span class="contact-icon">📍</span>
+                        <span>123 Fashion Street, Mumbai, India</span>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Veil Elegance</h3>
+                <p>Premium hijabs and modest fashion for the modern woman.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">📱</a>
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Pinterest">📌</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#collection">Shop</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#payment-policy">Payment Policy</a></li>
+                    <li><a href="#track">Track Order</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe for exclusive offers and updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Veil Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeWishlist()">&times;</span>
+            <h2>Your Wishlist</h2>
+            <div id="wishlist-items"></div>
+        </div>
+    </div>
+
+    <div id="bag-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBag()">&times;</span>
+            <h2>Your Bag</h2>
+            <div id="bag-items"></div>
+            <div class="bag-total">
+                <span>Total:</span>
+                <span id="bag-total-amount">₹0.00</span>
+            </div>
+            <button class="checkout-button" onclick="openCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content checkout-modal-content">
+            <span class="close-modal" onclick="closeCheckout()">&times;</span>
+            <div class="checkout-container">
+                <div class="checkout-sidebar">
+                    <h3>Payment Methods</h3>
+                    <ul class="payment-categories">
+                        <li class="payment-category active" data-category="cod">Cash on Delivery</li>
+                        <li class="payment-category" data-category="online">Online Payment</li>
+                        <li class="payment-category" data-category="wallet">Wallet</li>
+                    </ul>
+                    <div class="payment-options">
+                        <div class="payment-option active" id="cod-options">
+                            <p>Pay when you receive your order</p>
+                        </div>
+                        <div class="payment-option" id="online-options">
+                            <div class="payment-method">
+                                <input type="radio" id="credit-card" name="online-payment" checked>
+                                <label for="credit-card">Credit/Debit Card</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" id="upi" name="online-payment">
+                                <label for="upi">UPI</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" id="netbanking" name="online-payment">
+                                <label for="netbanking">Net Banking</label>
+                            </div>
+                        </div>
+                        <div class="payment-option" id="wallet-options">
+                            <p>Pay using your wallet balance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="checkout-main">
+                    <div class="checkout-header">
+                        <h2>Checkout</h2>
+                        <div id="checkout-items"></div>
+                        <div class="checkout-total">
+                            <span>Total Amount:</span>
+                            <span id="checkout-total-amount">₹0.00</span>
+                        </div>
+                    </div>
+                    <form id="checkout-form" class="checkout-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="checkout-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="checkout-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="checkout-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Delivery Address</label>
+                            <textarea id="checkout-address" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="pincode">Pincode</label>
+                            <input type="text" id="checkout-pincode" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="checkout-city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="state">State</label>
+                            <input type="text" id="checkout-state" required>
+                        </div>
+                        <button type="submit" class="place-order-button">Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="order-success-modal" class="modal">
+        <div class="modal-content success-modal-content">
+            <span class="close-modal" onclick="closeOrderSuccess()">&times;</span>
+            <h2>Order Placed Successfully!</h2>
+            <p class="order-success-id">Order ID: <strong id="order-id">HC000000</strong></p>
+            <div class="success-animation">
+                <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                    <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                </svg>
+            </div>
+            <p class="success-message">Thank you for shopping with Veil Elegance!</p>
+            <p class="order-details">
+                Your order has been placed successfully. We've sent a confirmation email with your order details.
+                You can track your order using the order ID above.
+            </p>
+            <div class="success-actions">
+                <a href="shop.html" class="continue-shopping">Continue Shopping</a>
+                <a href="#track" class="track-order" onclick="closeOrderSuccess()">Track Order</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="profile-modal" class="modal">
+        <div class="modal-content profile-modal-content">
+            <span class="close-modal" onclick="closeProfile()">&times;</span>
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <span>👤</span>
+                </div>
+                <h2>Welcome Back!</h2>
+                <p>Sign in to access your account</p>
+            </div>
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="submit" class="auth-button">Sign In</button>
+                <p class="auth-switch">
+                    Don't have an account? <a href="#" id="show-register">Register</a>
+                </p>
+            </form>
+            <form id="register-form" class="auth-form" style="display: none;">
+                <div class="form-group">
+                    <label for="register-name">Full Name</label>
+                    <input type="text" id="register-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm-password">Confirm Password</label>
+                    <input type="password" id="register-confirm-password" required>
+                </div>
+                <button type="submit" class="auth-button">Register</button>
+                <p class="auth-switch">
+                    Already have an account? <a href="#" id="show-login">Sign In</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
